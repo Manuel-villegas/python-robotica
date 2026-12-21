@@ -1,0 +1,6 @@
+distancia: 5 cm
+atras
+media: 20 cm
+adelante
+lejos: 50 cm
+lento
